@@ -18,7 +18,7 @@ An analytical thinker, curious about people, business and the patterns connectin
   targeting, retention and marketing ROI.
 </p>
 <p>
-  ↗ <a href="YOUR_MAVEN_REPOSITORY_LINK">View project repository</a>
+  ↗ <a href="https://github.com/S-nana7/Maven-Marketing-Analysis" target="_blank">View Maven Marketing Project</a>
 </p>
 
 <hr>

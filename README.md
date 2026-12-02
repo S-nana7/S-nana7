@@ -41,7 +41,7 @@ An analytical thinker, curious about people, business and the patterns connectin
 </p>
 
 <p>
-  ↗ <a href="YOUR_HOSPITAL_REPOSITORY_LINK">View project repository</a>
+  ↗ <a href="https://github.com/S-nana7/Healthcare-Performance-Dashboard">View Healthcare Analytics Dashboard</a>
 </p>
 
 <hr>
@@ -63,7 +63,7 @@ An analytical thinker, curious about people, business and the patterns connectin
 </p>
 
 <p>
-  ↗ <a href="YOUR_COVID_REPOSITORY_LINK">View project repository</a>
+  ↗ <a href="https://github.com/S-nana7/Covid-Deaths-sql-tableau-analysis">View Covid Analysis</a>
 </p>
 
 <h2>
